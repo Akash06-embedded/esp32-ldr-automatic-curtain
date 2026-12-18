@@ -1,0 +1,6 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+
+ESP32Servo
+Adafruit_SSD1306_72x40
+U8g2_for_Adafruit_GFX
