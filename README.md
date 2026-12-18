@@ -22,11 +22,6 @@ Otherwise the servo returns to its closed position and the display clears.
 ## Libraries
 ESP32Servo, Adafruit GFX, Adafruit SSD1306
 
-## Demo
-![Circuit](media/circuit.png)
-[Watch the demo video](media/demo.mp4)
-Wokwi project: <your link>
-
 ## How it works
 Light level in range -> servo opens, OLED shows "GOOD MORNING".
 Out of range -> servo returns, OLED clears.
